@@ -1,0 +1,103 @@
+{
+  "images": 34,
+  "confidence": 0.5,
+  "match_iou": 0.5,
+  "classes": {
+    "dump truck": {
+      "reference": 12,
+      "tp": 10,
+      "fp": 1,
+      "fn": 2,
+      "precision": 0.909,
+      "recall": 0.833
+    },
+    "excavators": {
+      "reference": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null
+    },
+    "gloves": {
+      "reference": 2,
+      "tp": 0,
+      "fp": 0,
+      "fn": 2,
+      "precision": null,
+      "recall": 0.0
+    },
+    "hardhat": {
+      "reference": 32,
+      "tp": 24,
+      "fp": 16,
+      "fn": 8,
+      "precision": 0.6,
+      "recall": 0.75
+    },
+    "mask": {
+      "reference": 0,
+      "tp": 0,
+      "fp": 3,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": null
+    },
+    "no-hardhat": {
+      "reference": 7,
+      "tp": 5,
+      "fp": 2,
+      "fn": 2,
+      "precision": 0.714,
+      "recall": 0.714
+    },
+    "no-mask": {
+      "reference": 2,
+      "tp": 2,
+      "fp": 12,
+      "fn": 0,
+      "precision": 0.143,
+      "recall": 1.0
+    },
+    "no-safety vest": {
+      "reference": 3,
+      "tp": 2,
+      "fp": 21,
+      "fn": 1,
+      "precision": 0.087,
+      "recall": 0.667
+    },
+    "person": {
+      "reference": 4,
+      "tp": 4,
+      "fp": 42,
+      "fn": 0,
+      "precision": 0.087,
+      "recall": 1.0
+    },
+    "safety shoes": {
+      "reference": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null
+    },
+    "safety vest": {
+      "reference": 2,
+      "tp": 2,
+      "fp": 11,
+      "fn": 0,
+      "precision": 0.154,
+      "recall": 1.0
+    },
+    "wheel loader": {
+      "reference": 9,
+      "tp": 8,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.889
+    }
+  }
+}

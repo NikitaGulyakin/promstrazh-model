@@ -1,0 +1,483 @@
+{
+  "restricted-line-v3": [
+    {
+      "label": "hardhat",
+      "title": "Каска",
+      "confidence": 0.91572,
+      "xyxy": [
+        0.267655,
+        0.077543,
+        0.327241,
+        0.155949
+      ],
+      "source": "ppe",
+      "sources": [
+        "ppe",
+        "review",
+        "safety",
+        "site"
+      ]
+    },
+    {
+      "label": "safety vest",
+      "title": "Сигнальный жилет",
+      "confidence": 0.91215,
+      "xyxy": [
+        0.237365,
+        0.195493,
+        0.346891,
+        0.473608
+      ],
+      "source": "ppe",
+      "sources": [
+        "ppe",
+        "safety",
+        "site"
+      ]
+    },
+    {
+      "label": "person",
+      "title": "Человек",
+      "confidence": 0.88026,
+      "xyxy": [
+        0.209901,
+        0.059348,
+        0.377439,
+        0.891694
+      ],
+      "source": "site",
+      "sources": [
+        "ppe",
+        "site"
+      ]
+    },
+    {
+      "label": "safety shoes",
+      "title": "Защитная обувь",
+      "confidence": 0.54927,
+      "xyxy": [
+        0.237556,
+        0.783156,
+        0.292421,
+        0.871573
+      ],
+      "source": "site",
+      "sources": [
+        "site"
+      ]
+    }
+  ],
+  "construction-multi-v2": [
+    {
+      "label": "person",
+      "title": "Человек",
+      "confidence": 0.91981,
+      "xyxy": [
+        0.605727,
+        0.323091,
+        0.828438,
+        0.997761
+      ],
+      "source": "site",
+      "sources": [
+        "ppe",
+        "site"
+      ]
+    },
+    {
+      "label": "safety vest",
+      "title": "Сигнальный жилет",
+      "confidence": 0.90809,
+      "xyxy": [
+        0.186257,
+        0.4624,
+        0.354308,
+        0.838052
+      ],
+      "source": "ppe",
+      "sources": [
+        "ppe",
+        "site"
+      ]
+    },
+    {
+      "label": "no-hardhat",
+      "title": "Нет каски",
+      "confidence": 0.9073,
+      "xyxy": [
+        0.669083,
+        0.342206,
+        0.743577,
+        0.421319
+      ],
+      "source": "ppe",
+      "sources": [
+        "ppe",
+        "review",
+        "safety",
+        "vyra"
+      ]
+    },
+    {
+      "label": "person",
+      "title": "Человек",
+      "confidence": 0.90073,
+      "xyxy": [
+        0.147514,
+        0.323591,
+        0.369806,
+        0.995612
+      ],
+      "source": "site",
+      "sources": [
+        "ppe",
+        "site"
+      ]
+    },
+    {
+      "label": "no-hardhat",
+      "title": "Нет каски",
+      "confidence": 0.86739,
+      "xyxy": [
+        0.279736,
+        0.339441,
+        0.35508,
+        0.42639
+      ],
+      "source": "ppe",
+      "sources": [
+        "ppe",
+        "review",
+        "safety",
+        "site",
+        "vyra"
+      ]
+    },
+    {
+      "label": "safety vest",
+      "title": "Сигнальный жилет",
+      "confidence": 0.84738,
+      "xyxy": [
+        0.623402,
+        0.483692,
+        0.804261,
+        0.731423
+      ],
+      "source": "ppe",
+      "sources": [
+        "ppe",
+        "site"
+      ]
+    },
+    {
+      "label": "no-mask",
+      "title": "Нет маски",
+      "confidence": 0.6689,
+      "xyxy": [
+        0.286579,
+        0.4534,
+        0.323548,
+        0.501345
+      ],
+      "source": "ppe",
+      "sources": [
+        "ppe"
+      ]
+    },
+    {
+      "label": "no-mask",
+      "title": "Нет маски",
+      "confidence": 0.64174,
+      "xyxy": [
+        0.685711,
+        0.475693,
+        0.72687,
+        0.522502
+      ],
+      "source": "ppe",
+      "sources": [
+        "ppe"
+      ]
+    },
+    {
+      "label": "no-goggles",
+      "title": "Нет защитных очков",
+      "confidence": 0.5004,
+      "xyxy": [
+        0.294508,
+        0.439595,
+        0.345922,
+        0.481887
+      ],
+      "source": "safety",
+      "sources": [
+        "safety"
+      ]
+    }
+  ],
+  "fall-detected-v2": [
+    {
+      "label": "fall-detected",
+      "title": "Возможное падение",
+      "confidence": 0.9109,
+      "xyxy": [
+        0.246929,
+        0.309336,
+        0.800176,
+        0.640663
+      ],
+      "source": "vyra",
+      "sources": [
+        "safety",
+        "vyra"
+      ]
+    },
+    {
+      "label": "safety vest",
+      "title": "Сигнальный жилет",
+      "confidence": 0.81312,
+      "xyxy": [
+        0.534249,
+        0.350744,
+        0.681521,
+        0.556278
+      ],
+      "source": "site",
+      "sources": [
+        "ppe",
+        "site"
+      ]
+    },
+    {
+      "label": "person",
+      "title": "Человек",
+      "confidence": 0.76648,
+      "xyxy": [
+        0.234794,
+        0.31339,
+        0.823621,
+        0.646535
+      ],
+      "source": "site",
+      "sources": [
+        "ppe",
+        "site"
+      ]
+    },
+    {
+      "label": "person",
+      "title": "Человек",
+      "confidence": 0.5967,
+      "xyxy": [
+        0.227997,
+        0.200974,
+        0.78656,
+        0.997189
+      ],
+      "source": "ppe",
+      "sources": [
+        "ppe"
+      ]
+    }
+  ],
+  "empty-hall": [],
+  "dock": [
+    {
+      "label": "safety vest",
+      "title": "Сигнальный жилет",
+      "confidence": 0.8771,
+      "xyxy": [
+        0.822874,
+        0.41759,
+        0.887319,
+        0.56106
+      ],
+      "source": "ppe",
+      "sources": [
+        "ppe",
+        "safety",
+        "site"
+      ]
+    },
+    {
+      "label": "hardhat",
+      "title": "Каска",
+      "confidence": 0.84761,
+      "xyxy": [
+        0.186538,
+        0.375008,
+        0.220146,
+        0.415587
+      ],
+      "source": "ppe",
+      "sources": [
+        "ppe",
+        "review",
+        "site"
+      ]
+    },
+    {
+      "label": "hardhat",
+      "title": "Каска",
+      "confidence": 0.79182,
+      "xyxy": [
+        0.834581,
+        0.343985,
+        0.870869,
+        0.384205
+      ],
+      "source": "ppe",
+      "sources": [
+        "ppe",
+        "review",
+        "site"
+      ]
+    },
+    {
+      "label": "person",
+      "title": "Человек",
+      "confidence": 0.77943,
+      "xyxy": [
+        0.802386,
+        0.320281,
+        0.915404,
+        0.807949
+      ],
+      "source": "site",
+      "sources": [
+        "ppe",
+        "site"
+      ]
+    },
+    {
+      "label": "person",
+      "title": "Человек",
+      "confidence": 0.7291,
+      "xyxy": [
+        0.173966,
+        0.36411,
+        0.284324,
+        0.618284
+      ],
+      "source": "site",
+      "sources": [
+        "ppe",
+        "site"
+      ]
+    },
+    {
+      "label": "safety vest",
+      "title": "Сигнальный жилет",
+      "confidence": 0.64925,
+      "xyxy": [
+        0.181124,
+        0.437491,
+        0.218646,
+        0.512922
+      ],
+      "source": "ppe",
+      "sources": [
+        "ppe",
+        "site"
+      ]
+    },
+    {
+      "label": "no-mask",
+      "title": "Нет маски",
+      "confidence": 0.50904,
+      "xyxy": [
+        0.838291,
+        0.391402,
+        0.858203,
+        0.414022
+      ],
+      "source": "ppe",
+      "sources": [
+        "ppe"
+      ]
+    }
+  ],
+  "warehouse-v3": [
+    {
+      "label": "hardhat",
+      "title": "Каска",
+      "confidence": 0.94126,
+      "xyxy": [
+        0.298935,
+        0.000253,
+        0.426841,
+        0.143854
+      ],
+      "source": "ppe",
+      "sources": [
+        "ppe",
+        "review",
+        "safety",
+        "site"
+      ]
+    },
+    {
+      "label": "no-mask",
+      "title": "Нет маски",
+      "confidence": 0.90764,
+      "xyxy": [
+        0.326335,
+        0.189114,
+        0.398864,
+        0.266833
+      ],
+      "source": "ppe",
+      "sources": [
+        "ppe"
+      ]
+    },
+    {
+      "label": "person",
+      "title": "Человек",
+      "confidence": 0.87026,
+      "xyxy": [
+        0.137684,
+        0.013433,
+        0.531194,
+        0.982842
+      ],
+      "source": "ppe",
+      "sources": [
+        "ppe",
+        "site"
+      ]
+    },
+    {
+      "label": "safety vest",
+      "title": "Сигнальный жилет",
+      "confidence": 0.83019,
+      "xyxy": [
+        0.231318,
+        0.267749,
+        0.459698,
+        0.833273
+      ],
+      "source": "site",
+      "sources": [
+        "ppe",
+        "safety",
+        "site"
+      ]
+    },
+    {
+      "label": "no-goggles",
+      "title": "Нет защитных очков",
+      "confidence": 0.55505,
+      "xyxy": [
+        0.315254,
+        0.116112,
+        0.413853,
+        0.183144
+      ],
+      "source": "safety",
+      "sources": [
+        "safety"
+      ]
+    }
+  ]
+}

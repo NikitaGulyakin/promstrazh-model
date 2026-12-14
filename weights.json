@@ -1,0 +1,37 @@
+{
+  "vyra": {
+    "url": "https://huggingface.co/Hexmon/vyra-yolo-ppe-detection/resolve/08895b33d95d2587423ebe4f7c1b9c41beebd642/best.onnx",
+    "source": "https://huggingface.co/Hexmon/vyra-yolo-ppe-detection/tree/08895b33d95d2587423ebe4f7c1b9c41beebd642",
+    "license": "cc-by-4.0",
+    "sha256": "b99fed37bae1d111ddb622a0ef9077d42918a4daebd4a0bffbd8faaba273f246",
+    "bytes": 103655282
+  },
+  "ppe": {
+    "url": "https://huggingface.co/mancalazure/construction-ppe-safety/resolve/70cc801710f246765f70ada7248d9560ec749bb2/best.onnx",
+    "source": "https://huggingface.co/mancalazure/construction-ppe-safety/tree/70cc801710f246765f70ada7248d9560ec749bb2",
+    "license": "cc-by-4.0",
+    "sha256": "1d5f3cf69883e89ba6e2b3836a0b21623044e9a682f1f00dfbacac97b99baf94",
+    "bytes": 12245828
+  },
+  "review": {
+    "url": "https://huggingface.co/nduka1999/nd_ppe_yolo11s/resolve/90f3e8915ef403dbbc77bb6ba713916321e2970f/best.onnx",
+    "source": "https://huggingface.co/nduka1999/nd_ppe_yolo11s/tree/90f3e8915ef403dbbc77bb6ba713916321e2970f",
+    "license": "mit",
+    "sha256": "f3d600afc077aac988a25f6f51a04f80a81857fa30943fc91fb11eebc0afe1e4",
+    "bytes": 37934347
+  },
+  "site": {
+    "url": "https://huggingface.co/constructelligence/construction-site-safety-hazards/resolve/aa75a5f5bf9d1caac57be2d574c7c87948fb6a1c/buildvision-hazards-v0.3.onnx",
+    "source": "https://huggingface.co/constructelligence/construction-site-safety-hazards/tree/aa75a5f5bf9d1caac57be2d574c7c87948fb6a1c",
+    "license": "agpl-3.0",
+    "sha256": "55f4dd2f53158eac4ff093d938b9fbda80c99454a03672145bbc36f539988249",
+    "bytes": 44766819
+  },
+  "safety": {
+    "url": "https://huggingface.co/ayushgupta7777/safetyvision-yolov8/resolve/56a71758b55f0e9f2b4b2d6b51a779a1f882da10/v2/best_896.onnx",
+    "source": "https://huggingface.co/ayushgupta7777/safetyvision-yolov8/tree/56a71758b55f0e9f2b4b2d6b51a779a1f882da10",
+    "license": "agpl-3.0",
+    "sha256": "b250353639e01800f9cbe79c6002b8b041bdae7560328b8e18ad4a42dc3844e1",
+    "bytes": 44926046
+  }
+}

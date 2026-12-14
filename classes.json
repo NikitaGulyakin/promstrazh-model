@@ -1,0 +1,205 @@
+[
+  {
+    "id": 1,
+    "key": "fall-detected",
+    "name_ru": "Возможное падение",
+    "models": [
+      "vyra",
+      "safety"
+    ]
+  },
+  {
+    "id": 2,
+    "key": "gloves",
+    "name_ru": "Перчатки",
+    "models": [
+      "vyra",
+      "site",
+      "safety"
+    ]
+  },
+  {
+    "id": 3,
+    "key": "goggles",
+    "name_ru": "Защитные очки",
+    "models": [
+      "vyra",
+      "site",
+      "safety"
+    ]
+  },
+  {
+    "id": 4,
+    "key": "hardhat",
+    "name_ru": "Каска",
+    "models": [
+      "vyra",
+      "ppe",
+      "review",
+      "site",
+      "safety"
+    ]
+  },
+  {
+    "id": 5,
+    "key": "ladder",
+    "name_ru": "Лестница",
+    "models": [
+      "vyra"
+    ]
+  },
+  {
+    "id": 6,
+    "key": "mask",
+    "name_ru": "Маска",
+    "models": [
+      "vyra",
+      "ppe",
+      "safety"
+    ]
+  },
+  {
+    "id": 7,
+    "key": "no-gloves",
+    "name_ru": "Нет перчаток",
+    "models": [
+      "vyra",
+      "site",
+      "safety"
+    ]
+  },
+  {
+    "id": 8,
+    "key": "no-goggles",
+    "name_ru": "Нет защитных очков",
+    "models": [
+      "vyra",
+      "site",
+      "safety"
+    ]
+  },
+  {
+    "id": 9,
+    "key": "no-hardhat",
+    "name_ru": "Нет каски",
+    "models": [
+      "vyra",
+      "ppe",
+      "review",
+      "site",
+      "safety"
+    ]
+  },
+  {
+    "id": 10,
+    "key": "no-mask",
+    "name_ru": "Нет маски",
+    "models": [
+      "vyra",
+      "ppe",
+      "site",
+      "safety"
+    ]
+  },
+  {
+    "id": 11,
+    "key": "no-safety vest",
+    "name_ru": "Нет жилета",
+    "models": [
+      "vyra",
+      "ppe",
+      "review",
+      "site",
+      "safety"
+    ]
+  },
+  {
+    "id": 12,
+    "key": "person",
+    "name_ru": "Человек",
+    "models": [
+      "vyra",
+      "ppe",
+      "review",
+      "site",
+      "safety"
+    ]
+  },
+  {
+    "id": 13,
+    "key": "safety cone",
+    "name_ru": "Сигнальный конус",
+    "models": [
+      "vyra",
+      "ppe"
+    ]
+  },
+  {
+    "id": 14,
+    "key": "safety vest",
+    "name_ru": "Сигнальный жилет",
+    "models": [
+      "vyra",
+      "ppe",
+      "review",
+      "site",
+      "safety"
+    ]
+  },
+  {
+    "id": 15,
+    "key": "machinery",
+    "name_ru": "Техника",
+    "models": [
+      "ppe"
+    ]
+  },
+  {
+    "id": 16,
+    "key": "vehicle",
+    "name_ru": "Транспортное средство",
+    "models": [
+      "ppe"
+    ]
+  },
+  {
+    "id": 17,
+    "key": "safety shoes",
+    "name_ru": "Защитная обувь",
+    "models": [
+      "site"
+    ]
+  },
+  {
+    "id": 18,
+    "key": "excavator",
+    "name_ru": "Экскаватор",
+    "models": [
+      "site"
+    ]
+  },
+  {
+    "id": 19,
+    "key": "wheel loader",
+    "name_ru": "Фронтальный погрузчик",
+    "models": [
+      "site"
+    ]
+  },
+  {
+    "id": 20,
+    "key": "dump truck",
+    "name_ru": "Самосвал",
+    "models": [
+      "site"
+    ]
+  },
+  {
+    "id": 21,
+    "key": "no-harness",
+    "name_ru": "Признак отсутствия страховочной привязи",
+    "models": [
+      "safety"
+    ]
+  }
+]

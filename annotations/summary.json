@@ -1,0 +1,60 @@
+{
+  "train": {
+    "images": 307,
+    "boxes": 799,
+    "class_counts": {
+      "hardhat": 289,
+      "excavators": 107,
+      "dump truck": 77,
+      "no-hardhat": 92,
+      "wheel loader": 62,
+      "safety vest": 45,
+      "safety net": 3,
+      "no-safety vest": 21,
+      "no-mask": 36,
+      "mini-van": 1,
+      "truck": 1,
+      "barricade": 1,
+      "dumpster": 1,
+      "person": 42,
+      "gloves": 11,
+      "safety shoes": 9,
+      "mask": 1
+    },
+    "archive_sha256": "84216c88ae301de89856d002d4aea79737bd21ca2788c343299aafc620c26e79"
+  },
+  "valid": {
+    "images": 57,
+    "boxes": 221,
+    "class_counts": {
+      "no-hardhat": 9,
+      "hardhat": 115,
+      "no-mask": 14,
+      "no-safety vest": 14,
+      "person": 23,
+      "wheel loader": 11,
+      "dump truck": 8,
+      "safety vest": 6,
+      "excavators": 3,
+      "safety shoes": 13,
+      "gloves": 5
+    },
+    "archive_sha256": "7332feb6f5abd953e579d71f5b450b1cde4976d0aa8eb5982cc2ca0db45a7935"
+  },
+  "test": {
+    "images": 34,
+    "boxes": 73,
+    "class_counts": {
+      "no-hardhat": 7,
+      "no-safety vest": 3,
+      "person": 4,
+      "hardhat": 32,
+      "wheel loader": 9,
+      "dump truck": 12,
+      "no-mask": 2,
+      "safety vest": 2,
+      "gloves": 2
+    },
+    "archive_sha256": "a093df4fb69d7e6618671a20a6317960edf2f5c49b2658928b87e6e6c27f4bbf"
+  }
+}
